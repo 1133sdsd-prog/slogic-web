@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a2748" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="description" content="삼원엔지 자료실 — 제품 설명서 · 주문사양서, S LOGIC PC · slogic 앱 다운로드, 결선도, 모드버스 프로토콜, 특허 · 인증.">
+<title>자료실 — 삼원엔지 (31ENG)</title>
+<link rel="icon" type="image/png" href="slogic-mark.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="hd">
+  <div class="wrap hd-in">
+    <a class="brand" href="index.html" aria-label="삼원엔지 홈">
+      <img class="mark" src="slogic-mark.png" alt="S LOGIC" width="36" height="36">
+      <span class="brand-t">
+        <b>삼원 ENG</b>
+        <i data-en="SAMWON ENG · 31ENG">삼원이엔지 · 31ENG</i>
+      </span>
+    </a>
+    <nav class="gnb" aria-label="대표 메뉴">
+      <a href="products.html" data-en="Products">제품소개</a>
+      <a href="index.html#monitoring" data-en="Smart Monitoring">스마트 모니터링</a>
+      <a href="resources.html" class="on" aria-current="page" data-en="Data Room">자료실</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language / 언어">
+      <button type="button" data-lang="ko" class="on" aria-pressed="true">KOR</button>
+      <button type="button" data-lang="en" aria-pressed="false">ENG</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="sec" id="resources">
+    <div class="wrap">
+      <div class="sec-h">
+        <div>
+          <p class="eyebrow" data-en="DOCUMENTS &amp; DOWNLOADS">자료실</p>
+          <h2 class="h2" data-en="Data Room">자료실</h2>
+          <p class="h2-sub" data-en="Manuals, software, wiring, protocol and certification — everything needed before installation, in one place.">매뉴얼부터 결선도·프로토콜·인증까지, 설치 전에 필요한 서류를 한곳에.</p>
+          <p class="lead" data-en="Files go up as soon as they arrive. Until then each row and diagram shows what the document covers.">파일은 받는 대로 올립니다. 그때까지는 각 항목에 담긴 내용을 보여 드립니다.</p>
+        </div>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="자료실" data-rtabs>
+        <button type="button" role="tab" aria-selected="true" data-v="dl" data-en="Manuals / S/W">매뉴얼 · S/W</button>
+        <button type="button" role="tab" aria-selected="false" data-v="wire" data-en="Wiring">결선도</button>
+        <button type="button" role="tab" aria-selected="false" data-v="modbus" data-en="Modbus protocol">모드버스 프로토콜</button>
+        <button type="button" role="tab" aria-selected="false" data-v="cert" data-en="Patent · Certification">특허·인증</button>
+      </div>
+
+      <!-- 1. downloads -->
+      <div data-rp="dl">
+        <p class="lead" style="margin-top:18px" data-en="Product manuals, the <code>S LOGIC PC</code> installer and the <code>slogic</code> app. Tap a row and we will point you to the file.">제품 매뉴얼과 <code>S LOGIC PC</code> 설치 파일, <code>slogic</code> 앱입니다. 줄을 누르면 파일 안내가 뜹니다.</p>
+        <div class="dl" id="dlList"></div>
+        <div class="note">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.2v.2"/></svg>
+          <span data-en="<b>Files go up as soon as they arrive.</b> Until then each row shows what the document covers. Printed manuals ship with the controller."><b>파일은 받는 대로 올립니다.</b> 그때까지는 각 줄에 담긴 내용만 보여 드립니다. 인쇄 매뉴얼은 제품과 함께 발송됩니다.</span>
+        </div>
+      </div>
+
+      <!-- 2. wiring -->
+      <div data-rp="wire" hidden>
+        <p class="lead" style="margin-top:18px" data-en="Terminal wiring for the controller. Terminal numbers differ by model, so check the manual for the unit you have.">제어기 단자대 기준 결선 예시입니다. 모델마다 단자 번호가 다를 수 있으니 보유하신 기기의 매뉴얼과 함께 확인하세요.</p>
+
+        <figure class="diag">
+          <div class="diagsvg">
+          <svg viewBox="0 0 430 300" role="img" aria-label="전원·센서·출력·RS485 결선도">
+            <g class="sd">
+              <rect class="sd-blk" x="10" y="44" width="94" height="64" rx="8"/>
+              <text class="t" x="18" y="62" data-en="AC 220V">전원 AC 220V</text>
+              <text class="s" x="18" y="78">L · N · PE</text>
+              <text class="s" x="18" y="94" data-en="via breaker">차단기 경유</text>
+
+              <rect class="sd-blk" x="10" y="140" width="94" height="72" rx="8"/>
+              <text class="t" x="18" y="158" data-en="Sensor">센서</text>
+              <text class="s" x="18" y="174" data-en="TC / Pt100">열전대 / Pt100</text>
+              <text class="s" x="18" y="190" data-en="watch polarity">극성 주의</text>
+
+              <rect class="sd-box" x="155" y="34" width="122" height="210" rx="10"/>
+              <text class="t" x="216" y="52" text-anchor="middle">SF-31C</text>
+              <line class="sd-dash" x1="163" y1="130" x2="269" y2="130"/>
+              <text class="attr" x="167" y="66">L</text>
+              <text class="attr" x="167" y="82">N</text>
+              <text class="attr" x="167" y="98">PE</text>
+              <text class="attr" x="167" y="160">TC+</text>
+              <text class="attr" x="167" y="176">TC−</text>
+              <text class="attr" x="167" y="192">RTD</text>
+              <text class="attr" x="265" y="66" text-anchor="end">OUT1</text>
+              <text class="attr" x="265" y="82" text-anchor="end">OUT2</text>
+              <text class="attr" x="265" y="98" text-anchor="end">OUT3</text>
+              <text class="attr" x="265" y="114" text-anchor="end">COM</text>
+              <text class="attr" x="212" y="236" text-anchor="middle">A</text>
+              <text class="attr" x="236" y="236" text-anchor="middle">B</text>
+
+              <line class="sd-wp" x1="104" y1="62" x2="155" y2="62"/>
+              <line class="sd-w" x1="104" y1="78" x2="155" y2="78"/>
+              <line class="sd-wc" x1="104" y1="94" x2="155" y2="94"/>
+              <line class="sd-wp" x1="104" y1="156" x2="155" y2="156"/>
+              <line class="sd-w" x1="104" y1="172" x2="155" y2="172"/>
+              <line class="sd-wb" x1="104" y1="188" x2="155" y2="188"/>
+
+              <rect class="sd-blk" x="326" y="44" width="94" height="96" rx="8"/>
+              <text class="t" x="336" y="62" data-en="Outputs">출력부</text>
+              <text class="s" x="336" y="78" data-en="comp · defrost · fan">콤프 · 제상 · 팬</text>
+              <text class="s" x="336" y="94" data-en="via SSR / relay">SSR · 릴레이 경유</text>
+              <text class="s" x="336" y="110" data-en="within rating">정격 이내</text>
+              <line class="sd-wp" x1="277" y1="62" x2="326" y2="62"/>
+              <line class="sd-wp" x1="277" y1="78" x2="326" y2="78"/>
+              <line class="sd-wp" x1="277" y1="94" x2="326" y2="94"/>
+
+              <line class="sd-wb" x1="212" y1="244" x2="212" y2="262"/>
+              <line class="sd-wb" x1="236" y1="244" x2="236" y2="272"/>
+              <line class="sd-bus" x1="212" y1="262" x2="382" y2="262"/>
+              <line class="sd-bus" x1="236" y1="272" x2="382" y2="272"/>
+              <path class="sd-bus" d="M382 262 l-8 -4 v8 z" fill="#2f7de0"/>
+              <text class="s" x="382" y="252" text-anchor="end">RS485 A / B</text>
+              <text class="s" x="382" y="292" text-anchor="end" data-en="→ S LOGIC PC · upper device">→ S LOGIC PC · 상위기기</text>
+              <text class="s" x="10" y="232" data-en="120Ω terminator at bus end">버스 끝 종단저항 120Ω</text>
+            </g>
+          </svg>
+          </div>
+          <figcaption data-en="Power, sensor, output and RS485 terminals. Colours: orange = live / +, grey = neutral / −, green = earth, blue = RS485.">전원 · 센서 · 출력 · RS485 단자. 색 구분 — 주황: 전원 L / 센서 +, 회색: N / −, 초록: 접지(PE), 파랑: RS485.</figcaption>
+        </figure>
+
+        <figure class="diag">
+          <div class="diagsvg">
+          <svg viewBox="0 0 430 150" role="img" aria-label="RS485 다중 연결도">
+            <g class="sd">
+              <rect class="sd-blk" x="10" y="34" width="106" height="62" rx="8"/>
+              <text class="t" x="20" y="52">S LOGIC PC</text>
+              <text class="s" x="20" y="68" data-en="server / upper device">서버 · 상위기기</text>
+              <text class="s" x="20" y="84" data-en="USB–RS485 converter">USB–RS485 변환기</text>
+
+              <line class="sd-bus" x1="116" y1="58" x2="420" y2="58"/>
+              <line class="sd-bus" x1="116" y1="70" x2="420" y2="70"/>
+              <text class="attr" x="122" y="52">A</text>
+              <text class="attr" x="122" y="84">B</text>
+
+              <line class="sd-wb" x1="152" y1="78" x2="152" y2="96"/>
+              <rect class="sd-box" x="122" y="96" width="60" height="34" rx="6"/>
+              <text class="s" x="152" y="117" text-anchor="middle">#1</text>
+
+              <line class="sd-wb" x1="242" y1="78" x2="242" y2="96"/>
+              <rect class="sd-box" x="212" y="96" width="60" height="34" rx="6"/>
+              <text class="s" x="242" y="117" text-anchor="middle">#2</text>
+
+              <line class="sd-wb" x1="332" y1="78" x2="332" y2="96"/>
+              <rect class="sd-box" x="302" y="96" width="60" height="34" rx="6"/>
+              <text class="s" x="332" y="117" text-anchor="middle">#N</text>
+
+              <text class="s" x="420" y="44" text-anchor="end" data-en="up to 255 units">최대 255대</text>
+              <text class="s" x="10" y="145" data-en="120Ω terminator at both ends · daisy chain, no star">양 끝 120Ω 종단 · 데이지체인 배선(성형 금지)</text>
+            </g>
+          </svg>
+          </div>
+          <figcaption data-en="Several controllers on one RS485 line, read by S LOGIC PC and the app.">여러 대의 제어기를 한 RS485 라인에 물려 <code>S LOGIC PC</code>와 앱에서 함께 봅니다.</figcaption>
+        </figure>
+
+        <ul class="pt" style="margin-top:16px">
+          <li data-en="Run power (L · N · PE) apart from signal wiring, and always earth PE.">전원(L · N · PE)은 신호선과 분리해 배선하고, PE는 반드시 접지합니다.</li>
+          <li data-en="Keep thermocouple polarity (+/−) and use compensating cable; match Pt100 to the 2-wire or 3-wire input of the unit.">열전대는 극성(+/−)을 지키고 보상도선을 사용합니다. Pt100은 기기 입력이 2선식인지 3선식인지 맞춰야 합니다.</li>
+          <li data-en="Heaters and compressors go through an SSR or relay; never exceed the controller contact rating.">히터·콤프 같은 큰 부하는 SSR 또는 릴레이를 거쳐 연결하고, 제어기 접점 정격을 넘기지 않습니다.</li>
+          <li data-en="Keep RS485 A/B the right way round and fit a 120Ω terminator at the end of the line.">RS485는 A/B를 바꾸지 않게 배선하고, 라인 끝에 120Ω 종단저항을 답니다.</li>
+        </ul>
+      </div>
+
+      <!-- 3. modbus -->
+      <div data-rp="modbus" hidden>
+        <p class="lead" style="margin-top:18px" data-en="Modbus RTU over RS485. The addresses below are draft examples and are confirmed against the protocol document.">RS485 모드버스 RTU 방식입니다. 아래 주소는 <b>시안용 예시</b>이며 실제 프로토콜 문서 기준으로 확정합니다.</p>
+
+        <div class="tabs" style="margin-top:14px;pointer-events:none">
+          <button type="button" tabindex="-1" aria-selected="false" style="background:var(--soft);border-style:dashed;color:var(--ink2)">RTU</button>
+          <button type="button" tabindex="-1" aria-selected="false" style="background:var(--soft);border-style:dashed;color:var(--ink2)">9600 bps</button>
+          <button type="button" tabindex="-1" aria-selected="false" style="background:var(--soft);border-style:dashed;color:var(--ink2)">8N1</button>
+          <button type="button" tabindex="-1" aria-selected="false" style="background:var(--soft);border-style:dashed;color:var(--ink2)" data-en="Slave 1–247">슬레이브 1–247</button>
+          <button type="button" tabindex="-1" aria-selected="false" style="background:var(--soft);border-style:dashed;color:var(--ink2)">FC 03 / 06 / 16</button>
+        </div>
+
+        <div class="tblwrap" id="regTable"></div>
+
+        <span class="code" id="regCode"></span>
+
+        <div class="note">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.2v.2"/></svg>
+          <span data-en="These are the same values the <code>slogic</code> app shows — PV, SV, output state, dIF/dIF delay and the alarm limits.">앱과 <code>S LOGIC PC</code>가 보여 주는 값(PV · SV · 출력 상태 · dIF/dLt · 경보 상한·하한)과 같은 레지스터입니다.</span>
+        </div>
+      </div>
+
+      <!-- 4. certification -->
+      <div data-rp="cert" hidden>
+        <p class="lead" style="margin-top:18px" data-en="Patent and certification documents for the Wi-Fi controller and the measuring instruments.">Wi-Fi 제어기와 계측기의 특허·인증 자료입니다.</p>
+
+        <div class="cert">
+          <article class="cert-c">
+            <span class="badge" data-en="PATENT">특허</span>
+            <h4 data-en="Wi-Fi controller patent">WI-FI 컨트롤러 특허</h4>
+            <p data-en="A patent for remote temperature monitoring and control over Wi-Fi. The registration number and the full document are published once confirmed from the Monday material.">Wi-Fi로 온도를 원격 모니터링·제어하는 방식에 대한 특허입니다. 등록번호와 전문은 월요일 자료로 확인해 게시합니다.</p>
+            <div class="rows">
+              <div><span class="k" data-en="SUBJECT">대상</span><span class="v">WI-FI CONTROLLER</span></div>
+              <div><span class="k" data-en="NUMBER">등록번호</span><span class="v" data-en="to be confirmed">확인 중</span></div>
+              <div><span class="k" data-en="DOCUMENT">원문</span><span class="v" data-en="PDF · on request">PDF · 요청 시</span></div>
+            </div>
+          </article>
+
+          <article class="cert-c">
+            <span class="badge soon" data-en="COMING">준비 중</span>
+            <h4 data-en="KC · CE certification">KC · CE 인증</h4>
+            <p data-en="Certification documents for the controllers and sensors are posted at official launch. Ask us for a copy before then.">제어기와 센서의 인증서는 정식 오픈 시 게시합니다. 그 전에 필요하시면 요청해 주세요.</p>
+            <div class="rows">
+              <div><span class="k">KC</span><span class="v" data-en="on request">요청 시 제공</span></div>
+              <div><span class="k">CE</span><span class="v" data-en="on request">요청 시 제공</span></div>
+              <div><span class="k" data-en="TEST REPORT">시험성적서</span><span class="v" data-en="on request">요청 시 제공</span></div>
+            </div>
+          </article>
+        </div>
+
+        <div class="note">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.2v.2"/></svg>
+          <span data-en="Need a spec sheet, drawing or certificate? Mail <b>31sweng@daum.net</b> or call <a href=&quot;tel:+82553213030&quot;><b>055-321-3030</b></a> and we will send it.">사양서·도면·인증서가 필요하시면 <b>31sweng@daum.net</b> 으로 메일 주시거나 <a href="tel:+82553213030"><b>055-321-3030</b></a>으로 전화 주세요.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-in">
+      <div>
+        <div class="foot-brand">
+          <img class="mark" src="slogic-mark.png" alt="S LOGIC" width="40" height="40">
+          <span>
+            <b>SAMWON ENG</b>
+            <i data-en="SAMWON ENG CO., LTD.">삼원이엔지</i>
+          </span>
+        </div>
+        <p class="foot-name" data-en="Temperature controllers, Wi-Fi controllers and measuring instruments.">온도조절기 · Wi-Fi 제어기 · 계측기 제조.</p>
+      </div>
+
+      <div class="foot-info">
+        <div class="row">
+          <span class="k" data-en="ADDRESS">주소</span>
+          <span data-en="703-4, Hwamok-dong, Gimhae-si, Gyeongsangnam-do, Korea">경상남도 김해시 화목동 703-4</span>
+        </div>
+        <div class="row">
+          <span class="k">TEL&nbsp;:</span><a href="tel:+82553213030">055-321-3030</a>
+          <span class="k" style="min-width:0;margin-left:10px">FAX&nbsp;:</span><span>055-321-3060</span>
+        </div>
+        <div class="row">
+          <span class="k" data-en="E-MAIL&nbsp;:">이메일&nbsp;:</span><span class="sel">31sweng@daum.net</span>
+        </div>
+      </div>
+
+      <div class="foot-slogan">Innovation for a Smart World</div>
+    </div>
+
+    <div class="foot-bar">
+      <span class="c">&copy; 2026 SAMWON ENG. All rights reserved.</span>
+      <button type="button" id="openPrivacy" data-en="Privacy Policy">개인정보처리방침</button>
+      <span class="note-s" data-en="Homepage design prototype · data room files and live device links connect as soon as they arrive.">홈페이지 개편 시안 · 자료실 파일과 기기 실시간 링크는 받는 대로 연결합니다.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+  <div class="mback" data-close></div>
+  <div class="mcard" id="mCard">
+    <div class="mhead">
+      <div style="flex:1;min-width:0"><h3 id="mTitle"></h3><small id="mSub"></small></div>
+      <button type="button" class="mclose" data-close aria-label="닫기">&times;</button>
+    </div>
+    <div class="mbody" id="mBody"></div>
+    <div class="mfoot" id="mFoot"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
